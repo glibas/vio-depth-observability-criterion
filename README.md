@@ -72,7 +72,8 @@ The OpenVINS and VINS-Mono checks quoted in the paper were run with the upstream
 
 ## Citation
 
-Please cite the paper above. Citation metadata is in `CITATION.cff`.
+Please cite the paper above. This repository is archived on Zenodo, https://doi.org/10.5281/zenodo.24526979
+(the DOI of all versions; it resolves to the latest one). Citation metadata is in `CITATION.cff`.
 
 ## Licence
 

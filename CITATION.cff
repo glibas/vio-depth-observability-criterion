@@ -2,9 +2,11 @@ cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper."
 title: "Depth-observability admission criterion for UAV visual-inertial odometry: code, notebook and results"
 type: software
-version: "1.0.0"
-date-released: "2026-11-25"
+version: "1.0.1"
+date-released: "2026-12-03"
 license: MIT
+doi: 10.5281/zenodo.24526979
+repository-code: "https://github.com/glibas/vio-depth-observability-criterion"
 authors:
   - family-names: Briia
     given-names: Glib
