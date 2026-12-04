@@ -72,11 +72,6 @@ After changing the code, rebuild the notebook with `python tools/build_notebook.
 The OpenVINS and VINS-Mono checks quoted in the paper were run with the upstream code bases outside this repository;
 `results/external/` holds the OpenVINS per-run values.
 
-## Citation
-
-Please cite the paper above. This repository is archived on Zenodo, https://doi.org/10.5281/zenodo.24526979
-(the DOI of all versions; it resolves to the latest one). Citation metadata is in `CITATION.cff`.
-
 ## Licence
 
 MIT, see `LICENSE`. The EuRoC MAV and TUM-VI datasets are the property of their authors and have their own licences.
