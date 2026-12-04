@@ -1,5 +1,7 @@
 # A Depth-Observability Admission Criterion for UAV Visual-Inertial Odometry
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24836867.svg)](https://doi.org/10.5281/zenodo.24836867)
+
 Code, notebook and results for the paper
 
 > G. Briia, I. Turkin, O. Liubimov. *A Depth-Observability Admission Criterion for UAV Visual-Inertial Odometry.*
