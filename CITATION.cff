@@ -10,12 +10,15 @@ repository-code: "https://github.com/glibas/vio-depth-observability-criterion"
 authors:
   - family-names: Briia
     given-names: Glib
+    orcid: "https://orcid.org/0009-0001-6543-7970"
     affiliation: 'National Aerospace University "Kharkiv Aviation Institute"'
   - family-names: Turkin
     given-names: Ihor
+    orcid: "https://orcid.org/0000-0002-3986-4186"
     affiliation: 'National Aerospace University "Kharkiv Aviation Institute"'
   - family-names: Liubimov
     given-names: Oleksandr
+    orcid: "https://orcid.org/0000-0003-3636-6939"
     affiliation: 'National Aerospace University "Kharkiv Aviation Institute"'
 keywords:
   - visual-inertial odometry
@@ -29,9 +32,12 @@ preferred-citation:
   authors:
     - family-names: Briia
       given-names: Glib
+      orcid: "https://orcid.org/0009-0001-6543-7970"
     - family-names: Turkin
       given-names: Ihor
+      orcid: "https://orcid.org/0000-0002-3986-4186"
     - family-names: Liubimov
       given-names: Oleksandr
+      orcid: "https://orcid.org/0000-0003-3636-6939"
   collection-title: "ISEAS / ISUN-AI 2026"
   year: 2026
